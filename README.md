@@ -1,19 +1,37 @@
-# The Future in Tech
+# Chaithanya Kesulappagari — Developer Portfolio
 
-<img src="https://raybo.org/tfit-feed/images/artwork.jpg" width="250">
+A responsive developer portfolio website built with Python and Streamlit.
 
-The [Future in Tech](https://go.raybo.org/tfit) is a weekly series powered by [LinkedIn Learning](https://www.linkedin.com/learning/) hosted by Senior Staff Instructor [Ray Villalobos](https://www.linkedin.com/in/planetoftheweb).
+## Run locally
 
-You can [watch it on LinkedIn](https://go.raybo.org/tfit-episodes) every Thursday at 2pm ET, 11am PT. The goal of this series is to spark conversations, provide practical tips and resources to help developers work, learn, and tackle challenges related to working in the technology industry.
+```bash
+python -m venv .venv
+```
 
-We're talking about Generative AI tools like ChatGPT, Dall-E*2, Hugging Face by talking to some of the leaders delivering the tools, strategies and technologies that make working in technology exciting. We'll discuss how they broke into technology, business strategies, ethical concerns and technical skills.
+Activate the environment, then install dependencies:
 
-You have a chance to hear from people who are not just talking about, but building the next generation tools like Open AI and leaders who've worked for and with Fortune 500 companies like Microsoft, Google, LinkedIn,  IBM,  Open AI and more.
+```bash
+pip install -r requirements.txt
+```
 
----
-## More Info
-- [The Future in Tech Page](https://go.raybo.org/tfit)
-- [Episode Guide](https://go.raybo.org/tfit-episodes)
-- [YouTube Playlist](https://go.raybo.org/tfit-youtube)
-- [Podcast Feed - Audio Only](https://go.raybo.org/tfit-feed-audio)
-- [Episode Newsletter](https://go.raybo.org/tfit-newsletter)
+Start the website:
+
+```bash
+streamlit run app.py
+```
+
+Streamlit will print a local URL (usually http://localhost:8501).
+
+## Deploy from GitHub
+
+1. Create a GitHub repository.
+2. Add `app.py`, `requirements.txt`, and this `README.md`.
+3. Open [Streamlit Community Cloud](https://share.streamlit.io/).
+4. Connect GitHub and choose this repository.
+5. Set the main file path to `app.py`, then deploy.
+
+## Customize
+
+Edit the text, education, skills and contact details in `app.py`.
+The supplied resume did not include employment history or project details,
+so those sections are clearly marked for you to fill in accurately.
